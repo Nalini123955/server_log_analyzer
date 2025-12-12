@@ -1,0 +1,6 @@
+INFO User logged in
+ERROR Disk full
+WARNING High memory usage
+FAIL Login attempt failed
+INFO Backup completed
+ERROR Connection lost

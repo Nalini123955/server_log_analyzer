@@ -1,0 +1,4 @@
+ERROR Disk full
+WARNING High memory usage
+FAIL Login attempt failed
+ERROR Connection lost
